@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mobaby1214/heist",
+  "description": "Plan, draft and review content with your connected AI chat.",
+  "title": "Heist",
+  "version": "1.0.2",
+  "websiteUrl": "https://heistbrain.com/agent-inbox?utm_source=mcp-registry&utm_medium=directory&utm_campaign=ai_chat_test",
+  "repository": { "url": "https://github.com/mobaby1214/heist-connector", "source": "github" },
+  "icons": [{ "src": "https://heistbrain.com/favicon.svg", "mimeType": "image/svg+xml" }],
+  "remotes": [{ "type": "streamable-http", "url": "https://app.heistbrain.com/mcp" }]
+}
