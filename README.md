@@ -25,7 +25,7 @@ This is an overview, not the full list. What the connector can do, with examples
 
 ## Where Heist publishes today
 
-Publish articles to a Heist-hosted blog, your own connected domain or a WordPress site you connect. You can also schedule and publish Pins to connected Pinterest boards.
+Publish articles to a Heist-hosted blog or your own connected domain. You can also schedule and publish Pins to connected Pinterest boards.
 
 Direct publishing to Facebook, Instagram and TikTok is not currently available to new accounts. LinkedIn and YouTube are not included in the publishing routes advertised here. You can still prepare drafts for these channels and post them yourself.
 
